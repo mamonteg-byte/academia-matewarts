@@ -1,6 +1,6 @@
 // Guarda la app en la tablet para que funcione sin internet.
 // Al cambiar la app, sube el número de VERSION para que la tablet descargue la nueva.
-const VERSION = 'matewarts-v1';
+const VERSION = 'matewarts-v2';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest',
   'fonts/fonts.css', 'fonts/Cinzel-0.woff2', 'fonts/CinzelDecorative-1.woff2',
